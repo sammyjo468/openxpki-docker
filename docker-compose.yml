@@ -6,7 +6,6 @@ services:
 #    restart: always
     container_name: OpenXPKI_Database
     image: mariadb:11.4
-    command: --default-authentication-plugin=mysql_native_password
     user: mysql:mysql
     volumes:
       - openxpkidb:/var/lib/mysql
