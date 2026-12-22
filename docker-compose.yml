@@ -54,7 +54,6 @@ services:
   client:
     << : *base-image
     container_name: OpenXPKI_Client
-    image: whiterabbitsecurity/openxpki3
     command: /usr/bin/openxpkictl start client --nd
     user: openxpkiclient:openxpkiclient
     group_add:
